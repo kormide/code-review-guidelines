@@ -33,7 +33,7 @@ Here is my recommended setup for PR notifications if using GitHub and Slack.
 
 1. On any page in GitHub, click your profile icon in the top right and go to Settings.
 1. On the left sidebar, under Integrations, click Scheduled Reminders.
-1. Under Configured organizations, you should see aspect-build. Click the pencil icon.
+1. Under Configured organizations, you should see your org. Click the pencil icon.
 
 #### Enable a scheduled daily reminder
 1. Configure a scheduled reminder on Weekdays at your usual start time.
